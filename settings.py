@@ -1,0 +1,43 @@
+# settings.py
+# 游戏配置文件，存储所有常量
+
+# 窗口设置
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+FPS = 60
+TITLE = "金币大作战"
+
+# 颜色定义 (RGB格式)
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+ORANGE = (255, 165, 0)
+PURPLE = (128, 0, 128)
+GRAY = (128, 128, 128)
+DARK_GRAY = (64, 64, 64)
+LIGHT_BLUE = (173, 216, 230)
+
+# 玩家设置
+PLAYER_SIZE = 40
+PLAYER_SPEED = 5
+PLAYER_MAX_HEALTH = 3
+PLAYER_COLOR = BLUE
+
+# 敌人设置
+ENEMY_SIZE = 35
+ENEMY_SPEED = 2
+ENEMY_COUNT = 5
+ENEMY_COLOR = RED
+
+# 金币设置
+COIN_SIZE = 20
+COIN_COLOR = YELLOW
+COIN_SCORE = 10
+
+# 游戏状态
+STATE_MENU = "menu"
+STATE_PLAYING = "playing"
+STATE_GAME_OVER = "game_over"
