@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+"""
+游戏配置文件
+存放所有游戏相关的常量设置
+"""
+
+# 窗口设置
+WINDOW_WIDTH = 800
+WINDOW_HEIGHT = 600
+FPS = 60
+
+# 颜色定义 (R, G, B)
+COLOR_WHITE = (255, 255, 255)
+COLOR_BLACK = (0, 0, 0)
+COLOR_RED = (255, 0, 0)
+COLOR_GREEN = (0, 255, 0)
+COLOR_BLUE = (0, 100, 255)
+COLOR_YELLOW = (255, 215, 0)
+COLOR_GRAY = (100, 100, 100)
+COLOR_DARK_GRAY = (50, 50, 50)
+
+# 玩家设置
+PLAYER_SIZE = 30
+PLAYER_SPEED = 5
+PLAYER_MAX_HEALTH = 3
+
+# 敌人设置
+ENEMY_SIZE = 25
+ENEMY_SPEED = 2
+ENEMY_COUNT = 4
+
+# 金币设置
+COIN_SIZE = 20
+COIN_SCORE = 10
+
+# 字体设置
+FONT_SIZE_LARGE = 48
+FONT_SIZE_MEDIUM = 32
+FONT_SIZE_SMALL = 24
